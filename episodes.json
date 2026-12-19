@@ -1428,10 +1428,17 @@
     "url": "https://www.bilibili.com/bangumi/play/ep3854828"
   },
   {
-    "ep_id": 4292449,
+    "ep_id": 3854829,
     "title": "205",
     "long_title": "慕兰之战29",
-    "cover": "https://i0.hdslb.com/bfs/archive/48f71930cdaa3b6618a8944052d89dfc4579d92c.jpg",
-    "url": "https://www.bilibili.com/bangumi/play/ep4292449"
+    "cover": "https://i0.hdslb.com/bfs/archive/682a9a7e553210fd1a10d8e95dab957071960734.jpg",
+    "url": "https://www.bilibili.com/bangumi/play/ep3854829"
+  },
+  {
+    "ep_id": 4292450,
+    "title": "206",
+    "long_title": "慕兰之战30",
+    "cover": "https://i0.hdslb.com/bfs/archive/231c154ea9d0f73393856ddd08bbb155da89d6b5.jpg",
+    "url": "https://www.bilibili.com/bangumi/play/ep4292450"
   }
 ]

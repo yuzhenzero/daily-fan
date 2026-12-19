@@ -203,5 +203,6 @@ const EPISODES = [
     {"ep_id":3854826,"title":"202","long_title":"慕兰之战26","cover":"https://i0.hdslb.com/bfs/archive/93fae2715dc4e4102b78f35f9101f9cb6e830d12.jpg","url":"https://www.bilibili.com/bangumi/play/ep3854826"},
     {"ep_id":3854827,"title":"203","long_title":"慕兰之战27","cover":"https://i0.hdslb.com/bfs/archive/57b97f1f09f96339e58c16cc91795f3f29bfe0c9.jpg","url":"https://www.bilibili.com/bangumi/play/ep3854827"},
     {"ep_id":3854828,"title":"204","long_title":"慕兰之战28","cover":"https://i0.hdslb.com/bfs/archive/481323aff65746ba6c85b441ead58d16cd12220a.jpg","url":"https://www.bilibili.com/bangumi/play/ep3854828"},
-    {"ep_id":4292449,"title":"205","long_title":"慕兰之战29","cover":"https://i0.hdslb.com/bfs/archive/48f71930cdaa3b6618a8944052d89dfc4579d92c.jpg","url":"https://www.bilibili.com/bangumi/play/ep4292449"}
+    {"ep_id":3854829,"title":"205","long_title":"慕兰之战29","cover":"https://i0.hdslb.com/bfs/archive/682a9a7e553210fd1a10d8e95dab957071960734.jpg","url":"https://www.bilibili.com/bangumi/play/ep3854829"},
+    {"ep_id":4292450,"title":"206","long_title":"慕兰之战30","cover":"https://i0.hdslb.com/bfs/archive/231c154ea9d0f73393856ddd08bbb155da89d6b5.jpg","url":"https://www.bilibili.com/bangumi/play/ep4292450"}
 ];
